@@ -1,0 +1,466 @@
+{
+ "info": {
+  "name": "feedback_db stored procedures",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "variable": [
+  {
+   "key": "baseUrl",
+   "value": "http://127.0.0.1:5000"
+  }
+ ],
+ "item": [
+  {
+   "name": "Stored procedures",
+   "item": [
+    {
+     "name": "POST /api/procedures/add-program",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/add-program",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "add-program"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"name\": \"Data Engineering\",\n  \"degree_level\": \"MASTER\",\n  \"duration_semesters\": 4\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/procedures/assign-lecturer",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/assign-lecturer",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "assign-lecturer"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"last_name\": \"Коваль\",\n  \"first_name\": \"Ірина\",\n  \"subject\": \"Data Visualization\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/procedures/assign-lecturer",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/assign-lecturer",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "assign-lecturer"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"last_name\": \"Невідомий\",\n  \"first_name\": \"Іван\",\n  \"subject\": \"Data Visualization\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/procedures/insert-nonames",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/insert-nonames",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "insert-nonames"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "POST /api/procedures/insert-nonames",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/insert-nonames",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "insert-nonames"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/procedures/rating-stat?stat=MAX",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/rating-stat?stat=MAX",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "rating-stat"
+       ],
+       "query": [
+        {
+         "key": "stat",
+         "value": "MAX"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "name": "GET /api/procedures/rating-stat?stat=AVG",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/rating-stat?stat=AVG",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "rating-stat"
+       ],
+       "query": [
+        {
+         "key": "stat",
+         "value": "AVG"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "name": "GET /api/procedures/rating-stat?stat=SUM",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/rating-stat?stat=SUM",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "rating-stat"
+       ],
+       "query": [
+        {
+         "key": "stat",
+         "value": "SUM"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "name": "GET /api/procedures/rating-stat?stat=XXX",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/rating-stat?stat=XXX",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "rating-stat"
+       ],
+       "query": [
+        {
+         "key": "stat",
+         "value": "XXX"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "name": "POST /api/procedures/split-companies",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/split-companies",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "split-companies"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "POST /api/procedures/split-companies",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/procedures/split-companies",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "procedures",
+        "split-companies"
+       ],
+       "query": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "1:M via triggers",
+   "item": [
+    {
+     "name": "GET /api/lecturer-publications",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturer-publications",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturer-publications"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "POST /api/lecturer-publications",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturer-publications",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturer-publications"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"lecturer_id\": 12,\n  \"title\": \"Test publication\",\n  \"pub_year\": 2025\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/lecturer-publications",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturer-publications",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturer-publications"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"lecturer_id\": 999,\n  \"title\": \"Orphan\",\n  \"pub_year\": 2025\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Triggers",
+   "item": [
+    {
+     "name": "POST /api/programs",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"name\": \"Test100\",\n  \"degree_level\": \"MASTER\",\n  \"duration_semesters\": 3\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "DELETE /api/academic-degrees/10",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/academic-degrees/10",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "academic-degrees",
+        "10"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "PUT /api/lecturers/1",
+     "request": {
+      "method": "PUT",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers/1",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers",
+        "1"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"email\": \"new.lecturer1@lpnu.example\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

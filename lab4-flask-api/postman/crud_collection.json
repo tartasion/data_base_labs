@@ -1,0 +1,560 @@
+{
+ "info": {
+  "name": "feedback_db CRUD API",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "variable": [
+  {
+   "key": "baseUrl",
+   "value": "http://127.0.0.1:5000"
+  }
+ ],
+ "item": [
+  {
+   "name": "Read",
+   "item": [
+    {
+     "name": "GET /api/programs",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/lecturers",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/lessons/1",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lessons/1",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lessons",
+        "1"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/reviews",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/reviews",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "reviews"
+       ],
+       "query": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Create",
+   "item": [
+    {
+     "name": "POST /api/programs",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"name\": \"Cloud Computing\",\n  \"degree_level\": \"MASTER\",\n  \"duration_semesters\": 3\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/lecturers",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"first_name\": \"Ольга\",\n  \"last_name\": \"Мартинюк\",\n  \"degree_id\": 1,\n  \"email\": \"lecturer13@lpnu.example\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/subject-lecturers",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/subject-lecturers",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "subject-lecturers"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"subject_id\": 3,\n  \"lecturer_id\": 13\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Update",
+   "item": [
+    {
+     "name": "PUT /api/programs/11",
+     "request": {
+      "method": "PUT",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs/11",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs",
+        "11"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"duration_semesters\": 4\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "PUT /api/lecturers/13",
+     "request": {
+      "method": "PUT",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers/13",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers",
+        "13"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"email\": \"o.martyniuk@lpnu.example\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delete",
+   "item": [
+    {
+     "name": "DELETE /api/subject-lecturers/3/13",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/subject-lecturers/3/13",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "subject-lecturers",
+        "3",
+        "13"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "DELETE /api/lecturers/13",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers/13",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers",
+        "13"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "DELETE /api/programs/11",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs/11",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs",
+        "11"
+       ],
+       "query": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Relations M:1",
+   "item": [
+    {
+     "name": "GET /api/programs/subjects",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs/subjects",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs",
+        "subjects"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/programs/1/subjects",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/programs/1/subjects",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "programs",
+        "1",
+        "subjects"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/student-groups/1/students",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/student-groups/1/students",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "student-groups",
+        "1",
+        "students"
+       ],
+       "query": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Relations M:M",
+   "item": [
+    {
+     "name": "GET /api/lecturers/subjects",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers/subjects",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers",
+        "subjects"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/subjects/lecturers",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/subjects/lecturers",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "subjects",
+        "lecturers"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "GET /api/lecturers/1/subjects",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers/1/subjects",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers",
+        "1",
+        "subjects"
+       ],
+       "query": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Errors",
+   "item": [
+    {
+     "name": "GET /api/lecturers/999",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/lecturers/999",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lecturers",
+        "999"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "POST /api/companies",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/api/companies",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "companies"
+       ],
+       "query": []
+      }
+     }
+    },
+    {
+     "name": "POST /api/students",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/students",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "students"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"group_id\": 1,\n  \"first_name\": \"A\",\n  \"last_name\": \"B\",\n  \"email\": \"student1@student.example\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "POST /api/lessons",
+     "request": {
+      "method": "POST",
+      "header": [
+       {
+        "key": "Content-Type",
+        "value": "application/json"
+       }
+      ],
+      "url": {
+       "raw": "{{baseUrl}}/api/lessons",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "api",
+        "lessons"
+       ],
+       "query": []
+      },
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"group_id\": 1,\n  \"subject_id\": 1,\n  \"lecturer_id\": 2,\n  \"lesson_date\": \"2026-12-01\",\n  \"topic\": \"x\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
